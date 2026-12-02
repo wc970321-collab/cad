@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">杰哥CAD看图器</string>
+    <string name="open_drawing">打开图纸</string>
+    <string name="sample_drawings">内置示例图纸</string>
+    <string name="recent_drawings">最近打开</string>
+    <string name="layers">图层</string>
+    <string name="viewports">视口与布局</string>
+    <string name="snap_settings">捕捉设置</string>
+    <string name="zoom_extents">全图</string>
+    <string name="tool_browse">看图</string>
+    <string name="tool_distance">测距离</string>
+    <string name="tool_polyline">连续测</string>
+    <string name="tool_area">测面积</string>
+    <string name="tool_angle">测角度</string>
+    <string name="tool_inspect">半径/坐标</string>
+    <string name="snap_endpoint">端点</string>
+    <string name="snap_midpoint">中点</string>
+    <string name="snap_intersection">交点</string>
+    <string name="snap_center">圆心</string>
+    <string name="snap_perpendicular">垂足</string>
+    <string name="snap_nearest">线段点</string>
+</resources>

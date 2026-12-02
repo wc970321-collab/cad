@@ -1,0 +1,6 @@
+{
+  "name": "杰哥CAD看图器",
+  "description": "专业手机CAD快速看图工具，完整支持DXF图纸图层控制、模型与布局视口切换、磁吸端点/线段捕捉及距离、连续长度、面积与角度精密测量。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
